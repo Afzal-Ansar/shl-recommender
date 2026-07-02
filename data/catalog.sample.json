@@ -1,0 +1,102 @@
+[
+  {
+    "entity_id": "720",
+    "name": "Occupational Personality Questionnaire OPQ32r",
+    "link": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+    "job_levels": ["Professional Individual Contributor", "Manager", "Director", "Executive"],
+    "languages": ["English International", "French (Canada)", "Portuguese", "Chinese Simplified"],
+    "duration": "25 minutes",
+    "duration_raw": "Approximate Completion Time in minutes = Untimed, approx. 25",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "The SHL Occupational Personality Questionnaire, the OPQ32, is one of the most widely used and respected measures of workplace behavioural style in the world.",
+    "keys": ["Personality & Behavior"]
+  },
+  {
+    "entity_id": "4034",
+    "name": "Core Java (Advanced Level) (New)",
+    "link": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)"],
+    "duration": "13 minutes",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "Multi-choice test that measures the knowledge of basic Java constructs, OOP concepts, files and exception handling, and advanced Java concepts like generics, collections, threads, strings and concurrency.",
+    "keys": ["Knowledge & Skills"]
+  },
+  {
+    "entity_id": "4059",
+    "name": "Docker (New)",
+    "link": "https://www.shl.com/products/product-catalog/view/docker-new/",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)"],
+    "duration": "10 minutes",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "Multi-choice test that measures the knowledge of Docker container, data management, Docker performance and swarm.",
+    "keys": ["Knowledge & Skills"]
+  },
+  {
+    "entity_id": "3971",
+    "name": "SHL Verify Interactive G+",
+    "link": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+    "job_levels": ["Graduate", "Manager", "Mid-Professional", "Professional Individual Contributor"],
+    "languages": ["English (USA)", "Chinese Traditional", "Korean", "Serbian"],
+    "duration": "36 minutes",
+    "status": "ok", "remote": "yes", "adaptive": "yes",
+    "description": "SHL Verify Interactive G+ is a test of general cognitive ability that also generates accurate assessments of three specific abilities: Deductive Reasoning, Inductive Reasoning, and Numerical Reasoning.",
+    "keys": ["Ability & Aptitude"]
+  },
+  {
+    "entity_id": "741",
+    "name": "Graduate Scenarios",
+    "link": "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+    "job_levels": ["Manager", "Mid-Professional", "Professional Individual Contributor", "Graduate"],
+    "languages": ["English International"],
+    "duration": "Untimed",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "Graduate Scenarios is a unique test of Managerial Judgement designed to assess judgement in graduates.",
+    "keys": ["Biodata & Situational Judgment"]
+  },
+  {
+    "entity_id": "726",
+    "name": "Sales Interview Guide",
+    "link": "https://www.shl.com/products/product-catalog/view/sales-interview-guide/",
+    "job_levels": ["Director", "Entry-Level", "Executive", "Manager"],
+    "languages": ["English International"],
+    "duration": "Untimed",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "The SHL Sales Model is mapped to the SHL Universal Competency Model (UCF).",
+    "keys": ["Personality & Behavior", "Personality & Behavior"]
+  },
+  {
+    "entity_id": "4207",
+    "name": "Microsoft Excel \n    365 (New)",
+    "link": "https://www.shl.com/products/product-catalog/view/microsoft-excel-365-new/",
+    "job_levels": ["Entry-Level"],
+    "languages": ["English (USA)"],
+    "duration": "35 minutes",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "The Microsoft Excel 365 simulation evaluates ability to perform certain operations in a simulated environment of MS Excel.",
+    "keys": ["Knowledge & Skills", "Simulations"]
+  },
+  {
+    "entity_id": "4302",
+    "name": "Global Skills Development Report",
+    "link": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "job_levels": ["Director", "Entry-Level", "Executive", "General Population", "Graduate", "Manager"],
+    "languages": [],
+    "duration": "",
+    "status": "ok", "remote": "yes", "adaptive": "no",
+    "description": "This report is designed to be given to individuals who have completed the Global Skills Assessment (GSA).",
+    "keys": ["Ability & Aptitude", "Assessment Exercises", "Biodata & Situational Judgment", "Competencies", "Development & 360", "Personality & Behavior"]
+  },
+  {
+    "entity_id": "331",
+    "name": "HIPAA (Security)",
+    "link": "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+    "job_levels": ["Front Line Manager", "Manager"],
+    "languages": ["English (USA)"],
+    "duration": "0 minutes",
+    "status": "ok", "remote": "yes", "adaptive": "yes",
+    "description": "The HIPAA (Security) test measures knowledge of compliance with the standards required by the Security and Electronic Signature Standards as they apply to HIPAA.",
+    "keys": ["Knowledge & Skills"]
+  }
+]
